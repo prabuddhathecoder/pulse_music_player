@@ -1,0 +1,7 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Disabled: Dart lint incorrectly flags mutable-field initialization in constructors
+    # that must remain as named params (not `this.field`) due to private field names.
+    prefer_initializing_formals: false
